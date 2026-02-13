@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jabes">
+    <!-- © 2020 Jabes -->
+    <title>CSS3 #14: Bayangan (Shadow)</title>
+    <style>
+        .text-shadow {
+            font-size: 30px;
+            text-shadow: 2px 2px 5px gray;
+        }
+        .box-shadow {
+            width: 200px;
+            height: 100px;
+            background: lightcoral;
+            box-shadow: 10px 10px 15px rgba(0,0,0,0.3);
+            margin: 30px;
+        }
+        .box-shadow-inset {
+            width: 200px;
+            height: 100px;
+            background: lightblue;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <h1>Tutorial CSS #14: Shadow</h1>
+    <p class="text-shadow">Teks dengan bayangan</p>
+    <div class="box-shadow">Kotak dengan bayangan luar</div>
+    <div class="box-shadow-inset">Kotak dengan bayangan dalam</div>
+</body>
+</html>
